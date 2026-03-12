@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fe503465d174bd449ef914e789d0919, type: 3}
+  m_Name: Key A
+  m_EditorClassIdentifier: Assembly-CSharp::ChordAudioMap
+  key: A
+  chords:
+  - id: 1
+    harmonyClip: {fileID: 8300000, guid: 65ab09bf52338cc44b0896a1e1c6a374, type: 3}
+  - id: 2
+    harmonyClip: {fileID: 8300000, guid: 72ef0a0b9b6771b4a88393e09adaaa4b, type: 3}
+  - id: 3
+    harmonyClip: {fileID: 8300000, guid: 35866ee28f51c3540b346a3bfcf21072, type: 3}
+  - id: 4
+    harmonyClip: {fileID: 8300000, guid: 93270a6cee54e0c4fb4b43f39b12cafd, type: 3}
+  - id: 5
+    harmonyClip: {fileID: 8300000, guid: 7b4863a5c79c087459865fe7c1fc96a4, type: 3}
+  - id: 6
+    harmonyClip: {fileID: 8300000, guid: e47034fc11035d8419bead06f95150f8, type: 3}
+  - id: 7
+    harmonyClip: {fileID: 8300000, guid: 04ee8d899df2e0a46a67fa0874e402cf, type: 3}
